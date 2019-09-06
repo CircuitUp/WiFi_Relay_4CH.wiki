@@ -15,6 +15,6 @@ This is a simple WiFi enabled 4 CH relay card for Home automation and any other 
 * Programming method  : Arduino IDE or Lua
 
  # Pinout
-
+![Pinout](https://user-images.githubusercontent.com/34935773/64452778-aa5ff300-d104-11e9-8d15-6fdeff270c79.png)
 
 
