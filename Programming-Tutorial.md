@@ -69,3 +69,13 @@ void loop() {
   delay(Delay);
 }
 ```
+## Hardware connection
+To upload program you have to use TTL converter(showing below) or you can use Arduino UNO by removing Atmega328 as same as TTL convertor.
+
+![image](https://user-images.githubusercontent.com/34935773/64472284-a3bf9300-d179-11e9-8624-b34081cae90e.png)
+
+| Footprint | Pitch | Pin count | Description |
+| --- | --- | --- | --- |
+| QFP | 0.5mm | 64 | |
+| CR2032 | SMD & THT | 2 | |
+| 1615 | | 4 | Bi color SMD LED |
