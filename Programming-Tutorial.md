@@ -89,3 +89,10 @@ Make connection between WiFi Relay 4CH and TTL converter
 **NOTE** : 
 Some TTL converters are using resistor voltage divider instead of voltage regulator. Hence them can't provide required current. Then some TTL will note be able to perform well. In that case **Disconnect WiFi Relay 3v3** line and **Power up WiFi relay using 100-240V AC** current. Then try again !
 
+## Upload Program
+* Use following settings in Arduino IDE. and also make sure selected COM port is proper one.
+* After upload the program, remove all TTL connection and power up by 100-240 V AC.
+* Enjoy !
+
+![image](https://user-images.githubusercontent.com/34935773/64472596-76291880-d17e-11e9-9bed-4a9af2f74b38.png)
+
