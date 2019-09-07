@@ -69,6 +69,7 @@ void loop() {
   delay(Delay);
 }
 ```
+
 ## Hardware connection
 To upload program you have to use TTL converter(showing below) or you can use Arduino UNO by removing Atmega328 as same as TTL convertor.
 
@@ -84,5 +85,7 @@ Make connection between WiFi Relay 4CH and TTL converter
 |RX|TX|
 |TX|RX|
 
-**NOTE** : Some TTL converters are using resistor voltage divider instead of voltage regulator. Hence them can't provide required current. Then some TTL will note be able to perform well. In that case **Disconnect WiFi Relay 3v3** line and **Power up WiFi relay using 100-240V AC** current. Then try again !
+
+**NOTE** : 
+Some TTL converters are using resistor voltage divider instead of voltage regulator. Hence them can't provide required current. Then some TTL will note be able to perform well. In that case **Disconnect WiFi Relay 3v3** line and **Power up WiFi relay using 100-240V AC** current. Then try again !
 
