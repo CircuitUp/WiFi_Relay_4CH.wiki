@@ -74,8 +74,15 @@ To upload program you have to use TTL converter(showing below) or you can use Ar
 
 ![image](https://user-images.githubusercontent.com/34935773/64472284-a3bf9300-d179-11e9-8624-b34081cae90e.png)
 
-| Footprint | Pitch | Pin count | Description |
-| --- | --- | --- | --- |
-| QFP | 0.5mm | 64 | |
-| CR2032 | SMD & THT | 2 | |
-| 1615 | | 4 | Bi color SMD LED |
+Make connection between WiFi Relay 4CH and TTL converter
+
+| WiFi Relay Pin| TTL Converter Pin|
+| --- | --- |
+|3v3| 3v3|
+|GND|GND|
+|GPIO0|GND|
+|RX|TX|
+|TX|RX|
+
+**NOTE** : Some TTL converters are using resistor voltage divider instead of voltage regulator. Hence them can't provide required current. Then some TTL will note be able to perform well. In that case **Disconnect WiFi Relay 3v3** line and **Power up WiFi relay using 100-240V AC** current. Then try again !
+
