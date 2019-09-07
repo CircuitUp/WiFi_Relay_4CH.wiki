@@ -6,7 +6,7 @@ This is a simple WiFi enabled 4 CH relay card for Home automation and any other 
 
 # Specification
 * Input               : 100-240V AC 50-60 Hz
-* Power consumption   : 3W
+* Power               : 3W
 * Controller          : ESP 8266 
 * Connectivity        : WiFi 802.11 b/g/n
 * Independent Channel : 4 CH
@@ -19,8 +19,8 @@ This is a simple WiFi enabled 4 CH relay card for Home automation and any other 
 
 # Dimension
 All Dimensional specs are here
-PCB Thickness : 1.6mm
-Components Max height : 16mm 
+* PCB Thickness : 1.6mm
+* Components Max height : 16mm 
 ![dim](https://user-images.githubusercontent.com/34935773/64469932-61d22500-d158-11e9-8ac6-2db9bd4dbf49.png)
 
 
