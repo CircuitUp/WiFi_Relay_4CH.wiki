@@ -18,7 +18,9 @@ This is a simple WiFi enabled 4 CH relay card for Home automation and any other 
 ![Pinout](https://user-images.githubusercontent.com/34935773/64452778-aa5ff300-d104-11e9-8d15-6fdeff270c79.png)
 
 # Dimension
-
+All Dimensional specs are here
+PCB Thickness : 1.6mm
+Components Max height : 16mm 
 ![dim](https://user-images.githubusercontent.com/34935773/64469932-61d22500-d158-11e9-8ac6-2db9bd4dbf49.png)
 
 
