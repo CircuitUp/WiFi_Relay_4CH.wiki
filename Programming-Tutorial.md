@@ -67,6 +67,26 @@ void loop() {
   digitalWrite(Relay3,LOW);
   digitalWrite(Relay4,LOW);
   delay(Delay);
+  digitalWrite(Relay1,HIGH);
+  digitalWrite(Relay2,LOW);
+  digitalWrite(Relay3,LOW);
+  digitalWrite(Relay4,LOW);
+  delay(Delay);
+  digitalWrite(Relay1,LOW);
+  digitalWrite(Relay2,HIGH);
+  digitalWrite(Relay3,LOW);
+  digitalWrite(Relay4,LOW);
+  delay(Delay);
+  digitalWrite(Relay1,LOW);
+  digitalWrite(Relay2,LOW);
+  digitalWrite(Relay3,HIGH);
+  digitalWrite(Relay4,LOW);
+  delay(Delay);
+  digitalWrite(Relay1,LOW);
+  digitalWrite(Relay2,LOW);
+  digitalWrite(Relay3,LOW);
+  digitalWrite(Relay4,HIGH);
+  delay(Delay);
 }
 ```
 
